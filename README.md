@@ -1,4 +1,13 @@
-## Hi there 👋
+# Hi, I'm Vihanga 👋
+
+Game developer focused on Unity and 3D art.  
+Building projects in C#, with a background in Blender modelling and texturing.
+
+## 🛠 Skills
+- **Game Dev:** Unity, C#
+- **3D Art:** Blender (modelling, UV unwrap, PBR texturing)
+- **Languages:** C#, Python
+
 
 <!--
 **vihanga-fernando/vihanga-fernando** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
