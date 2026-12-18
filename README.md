@@ -1,10 +1,10 @@
 # Hi, I'm Vihanga 👋
 
-Game developer focused on Unity and 3D art.  
-Building projects in C#, with a background in Blender modelling and texturing.
+Game developer focused on Unity, 3D art, and 2D game prototyping.  
+Building projects in C# and Python (Pygame), with a background in Blender modelling and texturing.
 
 ## 🛠 Skills
-- **Game Dev:** Unity, C#
+- **Game Dev:** Unity (3D), Pygame / Python (2D), C#
 - **3D Art:** Blender (modelling, UV unwrap, PBR texturing)
 - **Languages:** C#, Python
 
